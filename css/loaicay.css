@@ -1,0 +1,53 @@
+/* ===================================
+   LOẠI CÂY (CROPS PAGE)
+   Import global styles
+   =================================== */
+@import url("global.css");
+
+/* Page-specific styles for crops */
+.gv-crops {
+  background: linear-gradient(180deg, #0d0f0e 0%, rgba(43, 122, 66, 0.08) 50%, #0d0f0e 100%);
+}
+
+/* Enhanced crop card animations */
+.gv-crop-card {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.gv-crop-card::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(52, 152, 219, 0.1) 0%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.gv-crop-card:hover::after {
+  opacity: 1;
+}
+
+/* Filter button styling */
+.gv-filter-btn {
+  transition: all 0.2s ease;
+}
+
+.gv-filter-btn.active {
+  box-shadow: 0 4px 12px rgba(52, 152, 219, 0.3);
+}
+
+/* Crop image transform */
+.gv-crop-image {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.gv-crop-card:hover .gv-crop-image {
+  transform: scale(1.05);
+}

@@ -1,0 +1,42 @@
+/* ===================================
+   TÍNH NĂNG (FEATURES PAGE)
+   Import global styles
+   =================================== */
+@import url("global.css");
+
+/* Page-specific styles for features */
+.gv-features {
+  background: linear-gradient(180deg, #0d0f0e 0%, rgba(23, 63, 99, 0.08) 50%, #0d0f0e 100%);
+}
+
+/* Enhanced feature cards */
+.gv-feature-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.gv-feature-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #3498db, transparent);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gv-feature-card:hover::before {
+  opacity: 1;
+}
+
+/* Icon animations */
+.gv-feature-card i {
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.gv-feature-card:hover i {
+  transform: translateY(-4px) scale(1.1);
+  color: #5dade2;
+}
